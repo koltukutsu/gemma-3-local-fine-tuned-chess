@@ -1,0 +1,48 @@
+# Virtual environments
+venv/
+env/
+.env
+.venv
+
+# Model files
+chess_gemma_model/
+chess_gemma_tokenizer/
+chess_gemma_model_gguf/
+outputs/
+*.bin
+*.safetensors
+*.gguf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Dataset cache
+.cache/
+cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
